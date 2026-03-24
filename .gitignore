@@ -1,0 +1,15 @@
+# Python geçici dosyaları
+__pycache__/
+*.py[cod]
+
+# LaTeX geçici dosyaları
+*.aux
+*.log
+*.out
+*.toc
+*.gz
+*.synctex.gz
+
+# Oluşturulan CV dosyaları (Kişisel bilgi içerebileceği için repo'da tutulmamalı)
+ozgecmis.tex
+ozgecmis.pdf
